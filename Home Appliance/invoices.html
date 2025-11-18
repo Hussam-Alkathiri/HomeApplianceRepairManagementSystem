@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Customer - Home Appliance Repair System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+         <link rel="Stylesheet" href="./Static/CSS/styile.css">
+
+  
+</head>
+<body>
+     <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <!-- شعار الموقع -->
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="./Static/Imgs/Logo2.png" alt="Logo" width="40" height="40" class="me-2">
+            Home Repair System
+        </a>
+
+        <!-- زر القائمة في الأجهزة الصغيرة -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- عناصر القائمة -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">
+                        <i class="bi bi-house-door"></i> Dashboard
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="customers.html">
+                        <i class="bi bi-people"></i> Customers
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="technicians.html">
+                        <i class="bi bi-person-badge"></i> Technicians
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="orders.html">
+                        <i class="bi bi-clipboard-check"></i> Orders
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="invoices.html">
+                        <i class="bi bi-receipt"></i> Invoices
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="reports.html">
+                        <i class="bi bi-graph-up"></i> Reports
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+        <!-- Form Container -->
+        <div class="form-container">
+            <!-- Customer Info Badge -->
+            <div class="customer-info-badge">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h5 class="mb-1"><i class="bi bi-person-circle"></i> Customer ID: #001</h5>
+                        <small>Last updated: Oct 15, 2025</small>
+                    </div>
+                    <div>
+                        <span class="badge bg-light text-dark">Total Orders: 5</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-header">
+                <h2><i class="bi bi-pencil-square"></i> Edit Customer Information</h2>
+                <p class="text-muted mb-0">Update the customer information below</p>
+            </div>
+
+            <form>
+                <div class="row g-4">
+                    <!-- Customer Name -->
+                    <div class="col-md-12">
+                        <label for="customerName" class="form-label required-field">Customer Name</label>
+                        <div class="input-group">
+                            <span class="input-group-text">
+                                <i class="bi bi-person"></i>
+                            </span>
+                            <input type="text" class="form-control" id="customerName" value="Leema Salim" required>
+                        </div>
+                        <div class="form-text">Please enter the customer's full name</div>
+                    </div>
+
+                    <!-- Phone Number -->
+                    <div class="col-md-12">
+                        <label for="phoneNumber" class="form-label required-field">Phone Number</label>
+                        <div class="input-group">
+                            <span class="input-group-text">
+                                <i class="bi bi-telephone"></i>
+                            </span>
+                            <input type="tel" class="form-control" id="phoneNumber" value="+968 9123 4567" required>
+                        </div>
+                        <div class="form-text">Enter a valid Omani phone number</div>
+                    </div>
+
+                    <!-- Address -->
+                    <div class="col-md-12">
+                        <label for="address" class="form-label required-field">Address</label>
+                        <div class="input-group">
+                            <span class="input-group-text">
+                                <i class="bi bi-geo-alt"></i>
+                            </span>
+                            <textarea class="form-control" id="address" rows="3" required>Salalah, Dhofar</textarea>
+                        </div>
+                        <div class="form-text">Include area, street, and any landmarks</div>
+                    </div>
+
+                    <!-- Additional Notes -->
+                    <div class="col-md-12">
+                        <label for="notes" class="form-label">Additional Notes</label>
+                        <div class="input-group">
+                            <span class="input-group-text">
+                                <i class="bi bi-pencil"></i>
+                            </span>
+                            <textarea class="form-control" id="notes" rows="3" placeholder="Any additional information (optional)">Regular customer, prefers morning appointments</textarea>
+                        </div>
+                    </div>
+
+                    <!-- Status -->
+                    <div class="col-md-12">
+                        <label for="status" class="form-label">Customer Status</label>
+                        <div class="input-group">
+                            <span class="input-group-text">
+                                <i class="bi bi-toggle-on"></i>
+                            </span>
+                            <select class="form-select" id="status">
+                                <option value="active" selected>Active</option>
+                                <option value="inactive">Inactive</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Submit Buttons -->
+                    <div class="col-12 mt-4">
+                        <div class="d-flex justify-content-center gap-3">
+                            <button type="submit" class="btn btn-warning btn-submit">
+                                <i class="bi bi-check-circle"></i> Update Customer
+                            </button>
+                            <a href="customers.html" class="btn btn-secondary btn-submit">
+                                <i class="bi bi-x-circle"></i> Cancel
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <!-- Warning Card -->
+        <div class="row mt-4">
+            <div class="col-md-8 mx-auto">
+                <div class="alert alert-warning" role="alert">
+                    <h5 class="alert-heading"><i class="bi bi-exclamation-triangle"></i> Note</h5>
+                    <p>Be careful when updating customer information. Changes will affect all related orders and invoices.</p>
+                    <hr>
+                    <p class="mb-0">To delete this customer, go back to the customers list and click the delete button.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

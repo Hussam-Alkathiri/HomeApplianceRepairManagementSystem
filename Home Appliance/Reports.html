@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RepairSys - Reports</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+         <link rel="Stylesheet" href="./Static/CSS/styile.css">
+
+   
+</head>
+<body>
+     <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <!-- شعار الموقع -->
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="./Static/Imgs/Logo2.png" alt="Logo" width="40" height="40" class="me-2">
+            Home Repair System
+        </a>
+
+        <!-- زر القائمة في الأجهزة الصغيرة -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- عناصر القائمة -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">
+                        <i class="bi bi-house-door"></i> Dashboard
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="customers.html">
+                        <i class="bi bi-people"></i> Customers
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="technicians.html">
+                        <i class="bi bi-person-badge"></i> Technicians
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="orders.html">
+                        <i class="bi bi-clipboard-check"></i> Orders
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="invoices.html">
+                        <i class="bi bi-receipt"></i> Invoices
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="reports.html">
+                        <i class="bi bi-graph-up"></i> Reports
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+<!-- Page Header -->
+<div class="container my-5">
+  <h2 class="text-center mb-4">Your Orders Reports</h2>
+
+  <!-- Orders by Status -->
+  <div class="mb-5">
+    <h5>Orders by Status</h5>
+    <div class="row text-center">
+      <div class="col-md-3">
+        <div class="card bg-warning text-dark mb-3">
+          <div class="card-body">
+            Pending
+            <h3>3</h3>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card bg-info text-white mb-3">
+          <div class="card-body">
+            In Progress
+            <h3>2</h3>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card bg-success text-white mb-3">
+          <div class="card-body">
+            Completed
+            <h3>10</h3>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card bg-danger text-white mb-3">
+          <div class="card-body">
+            Cancelled
+            <h3>1</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recent Orders Table -->
+  <div>
+    <h5>Recent Orders</h5>
+    <table class="table table-striped">
+      <thead>
+        <tr>
+          <th>Order #</th>
+          <th>Appliance</th>
+          <th>Date</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>12345</td>
+          <td>Refrigerator</td>
+          <td>2025-11-15</td>
+          <td><span class="badge bg-warning text-dark">Pending</span></td>
+        </tr>
+        <tr>
+          <td>12346</td>
+          <td>AC</td>
+          <td>2025-11-16</td>
+          <td><span class="badge bg-info text-white">In Progress</span></td>
+        </tr>
+        <tr>
+          <td>12347</td>
+          <td>Washing Machine</td>
+          <td>2025-11-17</td>
+          <td><span class="badge bg-success text-white">Completed</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+  &copy; 2025 Home Appliance Repair Management System
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
